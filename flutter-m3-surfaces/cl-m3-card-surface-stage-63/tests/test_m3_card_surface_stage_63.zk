@@ -1,0 +1,13 @@
+// cl-m3-card-surface-stage-63: Test Suite
+import "../m3s_63.zk"
+
+fn test_run():
+    let surf = create_m3_surface_63("#161b22", 3)
+    if surf.border_radius != 19: sys_exit(1)
+    if surf.padding != 23: sys_exit(1)
+    let area = m3_surface_calc_area_63(20, 30)
+    if area != 600 + 63: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-m3-card-surface-stage-63!")

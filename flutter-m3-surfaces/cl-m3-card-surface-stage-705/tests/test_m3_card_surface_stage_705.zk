@@ -1,0 +1,13 @@
+// cl-m3-card-surface-stage-705: Test Suite
+import "../m3s_705.zk"
+
+fn test_run():
+    let surf = create_m3_surface_705("#161b22", 3)
+    if surf.border_radius != 13: sys_exit(1)
+    if surf.padding != 17: sys_exit(1)
+    let area = m3_surface_calc_area_705(20, 30)
+    if area != 600 + 705: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-m3-card-surface-stage-705!")
